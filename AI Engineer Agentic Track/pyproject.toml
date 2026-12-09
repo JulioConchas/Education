@@ -3,7 +3,9 @@ name = "ai-engineer-agentic-track"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
+    "gradio>=6.33.0",
     "openai>=3.61.0",
+    "pypdf>=7.3.0",
     "python-dotenv>=1.2.4",
 ]
 
